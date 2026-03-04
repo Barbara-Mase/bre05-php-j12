@@ -1,0 +1,184 @@
+/*$neonPurple: #5e60ce;*/
+/*$neonBlue: #64dfdf;*/
+/*$palatinate-purple: #7400b8;*/
+/*$white: #ffffff;*/
+/*$skobeloff: #006466;*/
+
+/*$gradient-top-left: linear-gradient(225deg, #7400b8, #6930c3, #5e60ce, #5390d9, #4ea8de, #48bfe3, #56cfe1);*/
+
+
+/* *****************************************************************
+TOOLS
+***************************************************************** */
+* {
+    box-sizing: border-box; /* On spécifie que la largeur (width) de chaque boîte comprend le padding et la bordure (par défaut, c'est seulement la largeur du contenu) */
+    margin: 0;
+    padding: 0;
+    
+}
+
+html {
+    font-size: 62.5%; /* 1rem = 10px (la formule est 10/16*100) la taille par défaut étant 16px */
+}
+
+body {
+    font-size: 1.6rem; /* on remets la taille du texte par défaut pour le body à 16px en utilisant les rem comme unité) */
+}
+
+
+/*GENERALITES*/
+* {
+
+    font-family: 'JetBrains Mono', monospace;
+}
+
+body {
+    background: linear-gradient(225deg, #7400b8, #6930c3, #5e60ce, #5390d9, #4ea8de, #48bfe3, #56cfe1);
+    color: #ffffff;
+    background-size: cover;
+}
+    
+
+/* MENU */
+
+header {
+    border-bottom: solid 1px #64dfdf;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    padding: 1em;
+}
+
+li {
+    list-style: none;
+    padding-left: 8em;
+    font-weight: bold;
+}
+a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+
+/*BODY*/
+
+
+.bloc-home {
+    display: flex;
+    flex: row;
+    justify-content: space-around;
+    align-content: center;
+}
+
+/* Bloc gauche*/
+
+.left-bloc {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+}
+
+
+/* Bloc droite*/
+
+
+.right-bloc {
+    background: linear-gradient(225deg, #7400b8, #6930c3, #5e60ce, #5390d9, #4ea8de, #48bfe3, #56cfe1);
+    padding-left: 2em;
+    padding-right: 2em;
+}
+.bloc-titre-artiste {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: solid 1px #64dfdf;
+
+}
+
+.album-cover {    
+    width: 4.5em;
+    height: 4.5em;
+    border-bottom: 0;
+
+}
+
+.img-equalizer, .logo-lecture {
+    width: 2em;
+}
+
+.album-titre {
+    color: #64dfdf;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.artiste {
+    color: #5e60ce;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* PAGE HOME */
+
+.tarifs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.choix {
+    display: flex;
+}
+
+.choix li {
+    color: black;
+    padding: 1em;
+}
+
+.bloc-choix {
+    background-color: #ffffff;
+
+    height: 25em;
+    
+}
+
+.basic {
+    
+}
+.premium {
+    height : 30em;
+}
+
+.entete-choix {
+    background-color: #7400b8;
+    margin-top: 0;
+}
+
+.entete-choix-premium {
+    background-color: #5390D9;
+}
+
+.h1-tarifs {
+    text-align: center;
+    margin: 1em;
+    font-size: 3rem;
+}
+
+.prix {
+    color: #5390D9;
+    font-size: 1.5rem;
+    padding: 0.2em;
+    font-weight: bold;
+    text-align: center;
+}
+
+.entete-choix h2 {
+    text-align: center;
+}
+
+.detail-formule {
+    display: flex; 
+    flex-direction: column;
+    justify-content: space-between;
+}
